@@ -18,7 +18,9 @@ ArrayList - linear collection based on an array with dynamic resize capabilities
 | 12 | List<T> ToList() |
 
 ### Stack
-Stack - LIFO (last in - first out) collection based on an arrayList
+Stack - LIFO (last in - first out) collection based on an ArrayList
+
+![Stack](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Lifo_stack.svg/700px-Lifo_stack.svg.png)
 | №| Method|
 | --- | --- |
 | 1 | void Push(T dataItem) |
