@@ -1,5 +1,5 @@
 # Linear
-### ArrayList 
+## ArrayList 
 ArrayList - linear collection based on an array with dynamic resize capabilities.
 
 | №| Method|
@@ -17,7 +17,7 @@ ArrayList - linear collection based on an array with dynamic resize capabilities
 | 11 | T[] ToArray() |
 | 12 | List<T> ToList() |
 
-### Stack
+## Stack
 Stack - LIFO (last in - first out) collection based on an ArrayList
 
 ![Stack](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Lifo_stack.svg/700px-Lifo_stack.svg.png)
