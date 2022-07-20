@@ -21,7 +21,8 @@ ArrayList - linear collection based on an array with dynamic resize capabilities
 Stack - LIFO (last in - first out) collection based on an ArrayList
 
 ![Stack](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Lifo_stack.svg/700px-Lifo_stack.svg.png)
-### Methods
+
+**Methods**
 | № | Method |
 | --- | --- |
 | 1 | void Push(T dataItem) |
@@ -29,20 +30,17 @@ Stack - LIFO (last in - first out) collection based on an ArrayList
 | 3 | T[] ToArray() |
 | 4 | string ToHumanReadable() |
 
-### Properties
+**Properties**
 | № | Property|
 | --- | --- |
-| 1 | int Count |
-| 2 | bool IsEmpty |
-| 3 | T Top |
+| 1 | int Count { get; } |
+| 2 | bool IsEmpty { get; } |
+| 3 | T Top { get; } |
 
 ## Queue
 Stack - FIFO (first in - first out) collection based on an ArrayList
 
-<div>
-<table>
-</table>
-</div>
+![Queue](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Data_Queue.svg/600px-Data_Queue.svg.png)
 
 **Methods**
 | №|  Method |
@@ -55,6 +53,6 @@ Stack - FIFO (first in - first out) collection based on an ArrayList
 **Properties**
 | № | Property |
 | --- | --- |
-| 1 | int Count |
-| 2 | bool IsEmpty |
-| 3 | T Top |
+| 1 | int Count { get; } |
+| 2 | bool IsEmpty { get; } |
+| 3 | T Top { get; } |
