@@ -58,12 +58,3 @@ Stack - FIFO (first in - first out) collection based on an ArrayList
 | 1 | int Count |
 | 2 | bool IsEmpty |
 | 3 | T Top |
-
-
-<div>
-    <table>
-        <tr><th>№</th><th>Method</th></tr>
-        <tr><td>1</td><td>Enqueue(T dataItem)</td></tr>
-        <tr><td>2</td><td>T Dequeue()</td></tr>
-    </table>
-</div>
