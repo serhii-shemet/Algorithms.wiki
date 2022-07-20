@@ -10,4 +10,8 @@ ArrayList - linear collection based on an array with dynamic resize capabilities
 | 4 | void InsertAt(T dataItem, int index) |
 | 5 | bool Remove(T dataItem) |
 | 6 | void RemoveAt(int index) |
+| 7 | void Clear() |
+| 8 | void Resize(int newSize) |
+| 9 | void Resize(int newSize, T defaultValue) |
+| 10 | void ForEach(Action<T> action) |
 
