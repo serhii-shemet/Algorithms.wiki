@@ -22,7 +22,7 @@ Stack - LIFO (last in - first out) collection based on an ArrayList
 
 ![Stack](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Lifo_stack.svg/700px-Lifo_stack.svg.png)
 ### Methods
-| №| Method|
+| № | Method |
 | --- | --- |
 | 1 | void Push(T dataItem) |
 | 2 | T Pop() |
@@ -30,7 +30,24 @@ Stack - LIFO (last in - first out) collection based on an ArrayList
 | 4 | string ToHumanReadable() |
 
 ### Properties
-| №| Method|
+| № | Property|
+| --- | --- |
+| 1 | int Count |
+| 2 | bool IsEmpty |
+| 3 | T Top |
+
+## Queue
+Stack - FIFO (first in - first out) collection based on an ArrayList
+### Methods
+| №|  Method |
+| --- | --- |
+| 1 | Enqueue(T dataItem) |
+| 2 | T Dequeue() |
+| 3 | T[] ToArray() |
+| 4 | string ToHumanReadable() |
+
+### Properties
+| № | Property |
 | --- | --- |
 | 1 | int Count |
 | 2 | bool IsEmpty |
