@@ -14,4 +14,6 @@ ArrayList - linear collection based on an array with dynamic resize capabilities
 | 8 | void Resize(int newSize) |
 | 9 | void Resize(int newSize, T defaultValue) |
 | 10 | void ForEach(Action<T> action) |
+| 11 | T[] ToArray() |
+| 12 | List<T> ToList() |
 
