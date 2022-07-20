@@ -39,7 +39,7 @@ Stack - LIFO (last in - first out) collection based on an ArrayList
 ## Queue
 Stack - FIFO (first in - first out) collection based on an ArrayList
 
-Methods
+**Methods**
 | №|  Method |
 | --- | --- |
 | 1 | Enqueue(T dataItem) |
@@ -47,7 +47,7 @@ Methods
 | 3 | T[] ToArray() |
 | 4 | string ToHumanReadable() |
 
-Properties
+**Properties**
 | № | Property |
 | --- | --- |
 | 1 | int Count |
