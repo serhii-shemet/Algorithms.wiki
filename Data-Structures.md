@@ -1,3 +1,13 @@
 # Linear
 ### ArrayList 
 ArrayList - linear collection based on an array with dynamic resize capabilities.
+
+| №| Method|
+| --- | --- |
+| 1 | void Add(T dataItem) |
+| 2 | void AddRange(IEnumerable<T> elements) |
+| 3 | void AddRepeatedly(T value, int count) |
+| 4 | void InsertAt(T dataItem, int index) |
+| 5 | bool Remove(T dataItem) |
+| 6 | void RemoveAt(int index) |
+
