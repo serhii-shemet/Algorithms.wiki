@@ -38,6 +38,7 @@ Stack - LIFO (last in - first out) collection based on an ArrayList
 
 ## Queue
 Stack - FIFO (first in - first out) collection based on an ArrayList
+
 ### Methods
 | №|  Method |
 | --- | --- |
