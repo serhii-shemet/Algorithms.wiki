@@ -17,3 +17,11 @@ ArrayList - linear collection based on an array with dynamic resize capabilities
 | 11 | T[] ToArray() |
 | 12 | List<T> ToList() |
 
+### Stack
+Stack - LIFO (last in - first out) collection based on an arrayList
+| №| Method|
+| --- | --- |
+| 1 | void Push(T dataItem) |
+| 2 | T Pop() |
+| 3 | T[] ToArray() |
+| 4 | string ToHumanReadable() |
