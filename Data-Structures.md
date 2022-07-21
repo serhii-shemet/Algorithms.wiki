@@ -73,3 +73,5 @@ Stack - FIFO (first in - first out) collection based on an ArrayList
 | 1 | int Count { get; } |
 | 2 | bool IsEmpty { get; } |
 | 3 | T Top { get; } |
+
+## Singly Linked List
