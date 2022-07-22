@@ -35,8 +35,6 @@ Stack - LIFO (last in - first out) collection based on an ArrayList
 | --- | --- |
 | 1 | void Push(T dataItem) |
 | 2 | T Pop() |
-| 3 | T[] ToArray() |
-| 4 | string ToHumanReadable() |
 
 ## Queue
 Stack - FIFO (first in - first out) collection based on an ArrayList
@@ -48,8 +46,6 @@ Stack - FIFO (first in - first out) collection based on an ArrayList
 | --- | --- |
 | 1 | Enqueue(T dataItem) |
 | 2 | T Dequeue() |
-| 3 | T[] ToArray() |
-| 4 | string ToHumanReadable() |
 
 
 ## Singly Linked List
