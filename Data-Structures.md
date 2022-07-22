@@ -25,15 +25,6 @@ ArrayList - linear collection based on an array with dynamic resize capabilities
 | 18 | T[] ToArray() |
 | 19 | List<T> ToList() |
 
-**Properties**
-| № | Property|
-| --- | --- |
-| 1 | int Count { get; } |
-| 2 | int Capacity { get; } |
-| 3 | bool IsEmpty { get; } |
-| 4 | T First { get; } |
-| 5 | T Last { get; } |
-
 ## Stack
 Stack - LIFO (last in - first out) collection based on an ArrayList
 
@@ -46,13 +37,6 @@ Stack - LIFO (last in - first out) collection based on an ArrayList
 | 2 | T Pop() |
 | 3 | T[] ToArray() |
 | 4 | string ToHumanReadable() |
-
-**Properties**
-| № | Property|
-| --- | --- |
-| 1 | int Count { get; } |
-| 2 | bool IsEmpty { get; } |
-| 3 | T Top { get; } |
 
 ## Queue
 Stack - FIFO (first in - first out) collection based on an ArrayList
@@ -67,11 +51,5 @@ Stack - FIFO (first in - first out) collection based on an ArrayList
 | 3 | T[] ToArray() |
 | 4 | string ToHumanReadable() |
 
-**Properties**
-| № | Property |
-| --- | --- |
-| 1 | int Count { get; } |
-| 2 | bool IsEmpty { get; } |
-| 3 | T Top { get; } |
 
 ## Singly Linked List
