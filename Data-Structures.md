@@ -4,6 +4,11 @@ ArrayList - linear collection based on an array with dynamic resize capabilities
 
 ![List](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Dynamic_array.svg/440px-Dynamic_array.svg.png)
 
+## Circular buffer
+Circular buffer - is a data structure that uses a single, fixed-size buffer as if it were connected end-to-end.
+
+![Circular buffer](https://ars.els-cdn.com/content/image/3-s2.0-B9780128037614000083-f08-04-9780128037614.jpg)
+
 ## Stack
 Stack - LIFO (last in - first out) collection based on an ArrayList
 
