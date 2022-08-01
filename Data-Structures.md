@@ -30,3 +30,7 @@ Singly Linked List is a linear data structure. Unlike arrays, linked list elemen
 A Doubly Linked List contains an extra pointer, typically called previous pointer, together with next pointer and data which are there in singly linked list.
 
 ![List](https://media.geeksforgeeks.org/wp-content/cdn-uploads/gq/2014/03/DLL1.png)
+
+## Skip List
+
+![List](https://media.geeksforgeeks.org/wp-content/uploads/Skip-List-3-4.jpg)
